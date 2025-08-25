@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Horologe</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="horloge">
+            <h1>HORLOGE</h1>
+            <div class="showclock">
+                <span id="hours">00</span>
+                <span>:</span>
+                <span id="minutes">00</span>
+                <span>:</span>
+                <span id="seconds">00</span>
+            </div>
+        </div>
+        <div class="chrono">
+            <h1>CHRONOMETRE</h1>
+            <div class="rest">
+                <div id="time">00:00:00</div>
+                <div class="btns">
+                    <button id="Start">Démarrer</button>
+                    <button id="Pause">Pause</button>
+                    <button id="reset">Rénitialiser</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="alarme">
+            <h1>ALARME</h1>
+            <div class="containeralarm">
+                <div class="setTime">
+                    <p>Heure :</p>
+                    <input type="time" id="Alarmtime">
+                </div>
+                <div class="btnsalarm">
+                    <button id="set" onclick="alarm()">Activer</button>
+                    <button id="clear" onclick="clearAlarm()">Désactver</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
